@@ -1,0 +1,15 @@
+﻿@import "tailwindcss";
+
+@theme {
+  --color-primary: #DC2626;
+  --color-navy: #172B4D;
+  --color-surface: #F5F6F8;
+  --color-body: #263238;
+  --color-muted: #64748B;
+  --color-line: #E5E7EB;
+}
+
+body { @apply bg-white text-body antialiased; }
+h1, h2, h3 { @apply text-navy font-bold; }
+.input { @apply w-full rounded-lg border border-line px-3 py-2 outline-none focus:border-primary; }
+.btn { @apply w-full rounded-lg bg-primary px-4 py-2 font-semibold text-white disabled:opacity-60; }
